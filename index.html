@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Icarus Color Palette — Design Reference</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Icarus</h1>
+      <p class="hero-subtitle">Color Palette & Design Tokens</p>
+      <p class="hero-meta">Tactical strategy tool — Valorant lineup & agent planner</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="color-section" data-theme="dark">
+      <h2>Core Theme — Tactical Violet</h2>
+      <div class="color-grid color-grid-large">
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #09090b;"></div>
+          <code>#09090b</code>
+          <p>background — Main app background</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #fafafa;"></div>
+          <code>#fafafa</code>
+          <p>foreground — Primary text</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #18181b;"></div>
+          <code>#18181b</code>
+          <p>card — Cards, panels, sidebar surfaces</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #fafafa;"></div>
+          <code>#fafafa</code>
+          <p>cardForeground — Text on cards</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #18181b;"></div>
+          <code>#18181b</code>
+          <p>popover — Dropdowns, menus</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #27272a;"></div>
+          <code>#27272a</code>
+          <p>secondary — Secondary surfaces, muted UI</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #27272a;"></div>
+          <code>#27272a</code>
+          <p>muted — Muted backgrounds</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #a1a1aa;"></div>
+          <code>#a1a1aa</code>
+          <p>mutedForeground — Secondary / muted text</p>
+        </article>
+        <article class="color-card accent-card">
+          <div class="swatch" style="--swatch: #7c3aed;"></div>
+          <code>#7c3aed</code>
+          <p>primary — Primary actions, focus, CTAs</p>
+        </article>
+        <article class="color-card accent-card">
+          <div class="swatch" style="--swatch: #f9fafb;"></div>
+          <code>#f9fafb</code>
+          <p>primaryForeground — Text on primary buttons</p>
+        </article>
+        <article class="color-card accent-card">
+          <div class="swatch" style="--swatch: #7c3aed;"></div>
+          <code>#7c3aed</code>
+          <p>ring — Focus rings</p>
+        </article>
+        <article class="color-card accent-card">
+          <div class="swatch" style="--swatch: #4c1d95;"></div>
+          <code>#4c1d95</code>
+          <p>selection — Selected text highlight</p>
+        </article>
+        <article class="color-card destructive-card">
+          <div class="swatch" style="--swatch: #ef4444;"></div>
+          <code>#ef4444</code>
+          <p>destructive — Delete, errors, warnings</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #fafafa;"></div>
+          <code>#fafafa</code>
+          <p>destructiveForeground — Text on destructive</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #27272a;"></div>
+          <code>#27272a</code>
+          <p>border / input — Borders, dividers, input fields</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="color-section" data-theme="dark">
+      <h2>Layout & UI Constants</h2>
+      <div class="color-grid">
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #141114;"></div>
+          <code>#141114</code>
+          <p>sideBarColor — Sidebar background</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #27272a;"></div>
+          <code>#27272a</code>
+          <p>highlightColor — Menu/dialog borders, hover outlines</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #1b1b1b;"></div>
+          <code>#1b1b1b</code>
+          <p>abilityBGColor — Ability icon backgrounds</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #1b1b1b;"></div>
+          <code>#1b1b1b</code>
+          <p>surface — Material surface (theme)</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="color-section" data-theme="dark">
+      <h2>Game Context — Agent / Strategy</h2>
+      <div class="color-grid">
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #772727;"></div>
+          <code>#772727</code>
+          <p>enemyBGColor — Enemy agent feedback background</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #3a7e5d;"></div>
+          <code>#3a7e5d</code>
+          <p>allyBGColor — Ally agent feedback background</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: rgba(255, 82, 82, 0.55);"></div>
+          <code>rgba(255,82,82,0.55)</code>
+          <p>enemyOutlineColor — Enemy agent outlines</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: rgba(105, 240, 175, 0.42);"></div>
+          <code>rgba(105,240,175,0.42)</code>
+          <p>allyOutlineColor — Ally agent outlines</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="color-section color-section-light" data-theme="light">
+      <h2>Pen / Drawing Colors</h2>
+      <div class="color-grid">
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #FFFFFF;"></div>
+          <code>#FFFFFF</code>
+          <p>Default pen</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #F44336;"></div>
+          <code>#F44336</code>
+          <p>Red — Pen option</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #2196F3;"></div>
+          <code>#2196F3</code>
+          <p>Blue — Pen option</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #FFEB3B;"></div>
+          <code>#FFEB3B</code>
+          <p>Yellow — Pen option</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #4CAF50;"></div>
+          <code>#4CAF50</code>
+          <p>Green — Pen option</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="color-section" data-theme="dark">
+      <h2>Utility & Custom Shape Defaults</h2>
+      <div class="color-grid">
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #22C55E;"></div>
+          <code>#22C55E</code>
+          <p>Custom Circle — Default fill for circles</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #3B82F6;"></div>
+          <code>#3B82F6</code>
+          <p>Custom Rectangle — Default fill for rectangles</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="color-section color-section-light" data-theme="light">
+      <h2>Folder Colors</h2>
+      <div class="color-grid">
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #F44336;"></div>
+          <code>#F44336</code>
+          <p>Red — Strategy folder pill</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #2196F3;"></div>
+          <code>#2196F3</code>
+          <p>Blue — Strategy folder pill</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #4CAF50;"></div>
+          <code>#4CAF50</code>
+          <p>Green — Strategy folder pill</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #FF9800;"></div>
+          <code>#FF9800</code>
+          <p>Orange — Strategy folder pill</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #9C27B0;"></div>
+          <code>#9C27B0</code>
+          <p>Purple — Strategy folder pill</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #18181b;"></div>
+          <code>#18181b</code>
+          <p>generic — Uncolored folders (card)</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="color-section" data-theme="dark">
+      <h2>Agent-Specific Ability Colors</h2>
+      <div class="color-grid">
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #0183ED;"></div>
+          <code>#0183ED</code>
+          <p>Sova — Recon arrows, drone, shock dart</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #8C06A3;"></div>
+          <code>#8C06A3</code>
+          <p>Kayo — Knife, Nullcmd ultimate</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #6A0EB6;"></div>
+          <code>#6A0EB6</code>
+          <p>Killjoy — Bot, turret, lockdown</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #FB6A9A;"></div>
+          <code>#FB6A9A</code>
+          <p>Raze — Blast pack</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #61FD83;"></div>
+          <code>#61FD83</code>
+          <p>Gekko — Creatures (Dizzy, Wingman, Thrash)</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #680A79;"></div>
+          <code>#680A79</code>
+          <p>Reyna — Soul orbs, Leer</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="color-section color-section-light" data-theme="light">
+      <h2>Semantic / Contextual</h2>
+      <div class="color-grid">
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #FF5252;"></div>
+          <code>#FF5252</code>
+          <p>redAccent — Attack side, delete actions</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #448AFF;"></div>
+          <code>#448AFF</code>
+          <p>blueAccent — Defense side</p>
+        </article>
+        <article class="color-card">
+          <div class="swatch" style="--swatch: #69F0AE;"></div>
+          <code>#69F0AE</code>
+          <p>greenAccent — Success, checkmarks</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Icarus v3.1.2 — Valorant strategy & lineup planner</p>
+    <p>Generated for UI design reference</p>
+  </footer>
+</body>
+</html>
